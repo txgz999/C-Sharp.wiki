@@ -140,7 +140,7 @@ More more details, see https://docs.microsoft.com/en-us/dotnet/csharp/language-r
 
 
 ### Delegate
-The Programming C# book has a good explanation to delegate. The president of the country may not attend some ceremony at some other country, but he may send a representative to represent him to go there and perform the things he suppose to do.
+The Programming C# book has a good explanation to delegate. The president of the country may not attend some ceremony at some other country, but he may send a representative to represent him to go there and perform the things he supposes to do.
 
 Beside the delegate type definition, there are three classes involved:
 # class that defines a method (to be wrapped in the delegate). Consider this is that representative
