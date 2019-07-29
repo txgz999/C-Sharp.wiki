@@ -143,9 +143,9 @@ More more details, see https://docs.microsoft.com/en-us/dotnet/csharp/language-r
 The Programming C# book has a good explanation to delegate. The president of the country may not attend some ceremony at some other country, but he may send a representative to represent him to go there and perform the things he supposes to do.
 
 Beside the delegate type definition, there are three classes involved:
-# class that defines a method (to be wrapped in the delegate). Consider this is that representative
-# class that create a delegate (using an object of type defined in 1). Consider this is the country or president
-# class that invokes the delegate. Consider this is the other country
+1. class that defines a method (to be wrapped in the delegate). Consider this is that representative
+2. class that create a delegate (using an object of type defined in 1). Consider this is the country or president
+3. class that invokes the delegate. Consider this is the other country
 
 Delegate is more flexible than interface:
 * no requirement to the method name
